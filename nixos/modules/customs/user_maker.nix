@@ -45,6 +45,7 @@
           lib.mapAttrs (name: _: {
             programs.home-manager.enable = true;
             home = {
+              enableNixpkgsReleaseCheck = false;
               username = name;
               homeDirectory = "/home/${name}";
               stateVersion = "25.11";
