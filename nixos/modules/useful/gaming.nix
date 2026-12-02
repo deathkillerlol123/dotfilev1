@@ -22,7 +22,7 @@
           extest.enable = true;
         };
       };
-      environment.systemPackages = with pkgs; [mangohud protonup-qt heroic];
+      environment.systemPackages = with pkgs; [protonup-qt heroic];
       hardware = lib.mkIf config.gaming.xbox.enable {
         xone.enable = true;
         xpad-noone.enable = false;
