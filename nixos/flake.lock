@@ -8,11 +8,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1796270584,
-        "narHash": "sha256-RA7RHfP8ja3IXoPZqt4MI8MBY8jnkEMvN1SLZszp/nc=",
+        "lastModified": 1796333415,
+        "narHash": "sha256-K8PVRQnAIjGksJGCIxn1pmQT8C0HzqiZQHYX3VekETo=",
         "ref": "refs/heads/master",
-        "rev": "04184c23a68bba6004113ae0a0cf54b98c9e9b4e",
-        "revCount": 5082,
+        "rev": "c45ceda4d1cbe1b6b69d800f895efd987b6fb8cf",
+        "revCount": 5083,
         "type": "git",
         "url": "https://gitlab.com/rycee/nur-expressions.git"
       },
@@ -262,11 +262,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796324385,
-        "narHash": "sha256-PeualS50/kRIiHAUrQu+qXWbPmBttbW4mWMlp4UHHEA=",
+        "lastModified": 1796334971,
+        "narHash": "sha256-5P6+qd+CP78dNxp6n6Xo1PudHVXds0J6ZbPzXtFQqqU=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "d423b6a74e3ad1d7cc8748036b638a28ff30a5f8",
+        "rev": "85242cf244e02fadfd2db8be79af60bb8c4af03c",
         "type": "github"
       },
       "original": {
