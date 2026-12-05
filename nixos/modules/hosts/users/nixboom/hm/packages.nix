@@ -17,6 +17,8 @@
         grim
         slurp
         swappy
+
+        p3x-onenote
         #gnumeric
         #gthumb
       ];
