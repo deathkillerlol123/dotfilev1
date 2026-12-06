@@ -5,7 +5,7 @@
       enableNushellIntegration = true;
       settings = {
         format = ''
-          ~❯asd
+          ~❯
         '';
         right_format = ''
           $time
