@@ -91,17 +91,18 @@
         gap_outer_horizontal = 0
         gap_outer_vertical = 0
 
-        scratchpad_width_ratio = 0.8
-        scratchpad_height_ratio = 0.9
-        border_px = 0
+        border_px = 1
+        border_color = 0x00FFFFFF
         root_color = 0x201b14ff
-        border_color = 0x201b14ff
-        focus_color = 0xfad060FF
+        focus_color = 0x00FFFFFF
         maximized_screen_color = 0x89aa61ff
         urgent_color = 0xad401fff
         scratchpad_color = 0x516c93ff
         global_color = 0xb153a7ff
         overlay_color = 0x14a57cff
+
+        scratchpad_width_ratio = 0.8
+        scratchpad_height_ratio = 0.9
 
         xwayland_persistence = 1
         touch_enable = 1
