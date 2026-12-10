@@ -17,7 +17,7 @@
             jj git push
           }
           def n [] {
-            nh os switch -d ~/dotfiles/nixos/
+            nh os switch -d always ~/dotfiles/nixos/
           }
           def t [] {
             cd ~/dotfiles/nixos
