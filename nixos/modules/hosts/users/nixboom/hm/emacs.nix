@@ -46,11 +46,11 @@
 
           (define-abbrev-table 'global-abbrev-table
             '(("fx" "{config,inputs,lib,pkgs,...}:{
-          flake.nixosModules.<name> = {config,inputs,lib,pkgs,...}: {
+          flake.nixosModules.placeholder = {config,inputs,lib,pkgs,...}: {
           };
         }")
               ("hx" "{config,inputs,lib,pkgs,...}:{
-          flake.homeModules.<name> = {config,inputs,lib,pkgs,...}: {
+          flake.homeModules.placeholder = {config,inputs,lib,pkgs,...}: {
           };
         }")
               ("wp" "{inputs,moduleWithSystem,...}:{
@@ -80,7 +80,24 @@
           (global-set-key (kbd "C-x f") #'jeff/format-nix-buffer)
 
           (use-package eglot
-            :hook (nix-mode . eglot-ensure))
+            :config
+            (setq eglot-workspace-configuration
+                  '(:nixd
+                    (:options
+                     (:nixos
+                      (:expr "(builtins.getFlake \"/home/nixboom/dotfiles/nixos\").nixosConfigurations.nixbtw.options")))))
+        
+            (add-to-list 'eglot-server-programs
+                         '(nix-mode . ("nixd")))
+        
+            :hook
+            (nix-mode . eglot-ensure))
+          (use-package company
+            :hook (eglot-managed-mode . company-mode)
+            :custom
+            (company-idle-delay 0.2)
+            (company-minimum-prefix-length 1))
+
           (use-package which-key
             :config
             (which-key-mode 1))
@@ -102,31 +119,33 @@
       '';
 
       extraPackages = epkgs:
-        with epkgs; [
-          kusanagi-theme
-          aggressive-indent
-          auto-complete
-          colorful-mode
-          company
-          consult
-          eglot-inactive-regions
-          format-all
-          golden-ratio
-          jinx
-          json-mode
-          lsp-latex
-          lsp-pyright
-          lsp-python-ms
-          lua-mode
-          python-mode
-          multiple-cursors
-          nix-mode
-          nixos-options
-          transient
-          tree-inspector
-          tree-sitter-indent
-          tree-sitter-langs
-        ];
+        with epkgs;
+          [
+            kusanagi-theme
+            aggressive-indent
+            auto-complete
+            colorful-mode
+            company
+            consult
+            eglot-inactive-regions
+            format-all
+            golden-ratio
+            jinx
+            json-mode
+            lsp-latex
+            lsp-pyright
+            lsp-python-ms
+            lua-mode
+            python-mode
+            multiple-cursors
+            nix-mode
+            nixos-options
+            transient
+            tree-inspector
+            tree-sitter-indent
+            tree-sitter-langs
+          ]
+          ++ [pkgs.nixd];
     };
   };
 }

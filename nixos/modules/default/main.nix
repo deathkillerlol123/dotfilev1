@@ -5,10 +5,7 @@
     inputs,
     ...
   }: let
-    enabled = names:
-      lib.genAttrs names (_: {
-        enable = true;
-      });
+    enabled = names: lib.genAttrs names (_: {enable = true;});
     df = lib.mkDefault;
     fmod = names: map (x: self.nixosModules.${x}) names;
   in {
@@ -78,12 +75,8 @@
       optimise.automatic = true;
     };
     nixpkgs = {
-      overlays = [
-        inputs.nur.overlays.default
-      ];
-      config = {
-        allowUnfree = true;
-      };
+      overlays = [inputs.nur.overlays.default];
+      config.allowUnfree = true;
     };
     security = {
       pam.services.swaylock = {};
