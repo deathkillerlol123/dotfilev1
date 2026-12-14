@@ -1,5 +1,23 @@
 {
   "nodes": {
+    "beaker-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1793900580,
+        "narHash": "sha256-TWJAVS60lHQO+4Gmt86qlT7RN25HrqCSl3n7EE+OP1o=",
+        "ref": "refs/heads/master",
+        "rev": "aedf6c0c93acb2a8f57ef3f94498332b3ab6db89",
+        "revCount": 48,
+        "shallow": false,
+        "type": "git",
+        "url": "https://git.bwaaa.space/beaker"
+      },
+      "original": {
+        "shallow": false,
+        "type": "git",
+        "url": "https://git.bwaaa.space/beaker"
+      }
+    },
     "firefox-addons": {
       "inputs": {
         "nixpkgs": [
@@ -262,17 +280,38 @@
         ]
       },
       "locked": {
-        "lastModified": 1797262994,
-        "narHash": "sha256-BUsrszj6r0AXyadJNCE5Ej/VqdbKhbgpPLHPhopFX1U=",
+        "lastModified": 1797266790,
+        "narHash": "sha256-5aM3qvVrtvmdmxFwKbZFB2HJz6zX/cO9Na5cJzysWpg=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "be545a91ba460a0729fe1306f225e570c4e996b8",
+        "rev": "e58fd43bd90821ae7425033a1f527cc4b2c44d87",
         "type": "github"
       },
       "original": {
         "owner": "nix-community",
         "repo": "NUR",
         "type": "github"
+      }
+    },
+    "omnisearch": {
+      "inputs": {
+        "beaker-src": "beaker-src",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794567997,
+        "narHash": "sha256-8n2XHs/SZqivC/p6+BA0u7U0zPGfjnuaMWbi6HfVLUg=",
+        "ref": "refs/heads/master",
+        "rev": "95a10c5f9bfa341b0422c4c04e1d5ff55c37ea35",
+        "revCount": 173,
+        "type": "git",
+        "url": "https://git.voidarc.co.uk/voidarc/omnisearch"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://git.voidarc.co.uk/voidarc/omnisearch"
       }
     },
     "root": {
@@ -285,6 +324,7 @@
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
         "nur": "nur",
+        "omnisearch": "omnisearch",
         "wrappers": "wrappers",
         "wshowkeys": "wshowkeys"
       }

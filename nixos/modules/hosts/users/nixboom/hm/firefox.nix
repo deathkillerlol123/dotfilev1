@@ -39,7 +39,9 @@
                 max-height: 0 !important;
               }
             '';
-            extensions.packages = with fire-addons; [bitwarden ublock-origin sidebery darkreader];
+            extensions = {
+              packages = with fire-addons; [bitwarden ublock-origin sidebery darkreader];
+            };
           };
         };
       };
