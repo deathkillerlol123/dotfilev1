@@ -86,10 +86,10 @@
                     (:options
                      (:nixos
                       (:expr "(builtins.getFlake \"/home/nixboom/dotfiles/nixos\").nixosConfigurations.nixbtw.options")))))
-              
+            
             (add-to-list 'eglot-server-programs
                          '(nix-mode . ("nixd")))
-              
+            
             :hook
             (nix-mode . eglot-ensure))
           (use-package company
