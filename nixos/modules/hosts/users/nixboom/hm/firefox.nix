@@ -31,6 +31,10 @@
               "browser.ml.enable" = false;
               "sidebar.revamp" = false;
             };
+            search = {
+              force = true;
+              default = "ddg";
+            };
             userChrome = ''
               #TabsToolbar {
                 visibility: collapse !important;
