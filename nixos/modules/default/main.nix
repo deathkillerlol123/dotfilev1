@@ -75,7 +75,10 @@
       optimise.automatic = true;
     };
     nixpkgs = {
-      overlays = [inputs.nur.overlays.default];
+      overlays = [
+        inputs.nur.overlays.default
+        inputs.nix-packages.overlays.default
+      ];
       config.allowUnfree = true;
     };
     security = {
