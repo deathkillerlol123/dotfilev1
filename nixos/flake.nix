@@ -26,10 +26,6 @@
       url = "git+https://git.voidarc.co.uk/voidarc/omnisearch";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    wayshowkey = {
-      url = "github:DreamMaoMao/wayshowkey";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
   outputs = {flake-parts, ...} @ inputs:
     flake-parts.lib.mkFlake {inherit inputs;} {
