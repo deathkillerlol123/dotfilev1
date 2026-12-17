@@ -26,11 +26,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1797393774,
-        "narHash": "sha256-xtz9x3mjywhcX4xrBFyJ1epCOvvdkfM1u6Olt0640WY=",
+        "lastModified": 1797480175,
+        "narHash": "sha256-sopLgSrHfF9igaezJQAnBHQEy50W+8bl37r1BJsJc70=",
         "ref": "refs/heads/master",
-        "rev": "c511df3cc6a723855fac753ef5e6f2a343fcef44",
-        "revCount": 5105,
+        "rev": "383b5a51f3f934c795f056118f1ef2164ad612fb",
+        "revCount": 5107,
         "type": "git",
         "url": "https://gitlab.com/rycee/nur-expressions.git"
       },
@@ -199,11 +199,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1797463585,
-        "narHash": "sha256-1wbcAtBaB95tpPAmJgMvRvXbsm9/qV9OhW2uIJSpIbg=",
+        "lastModified": 1797504071,
+        "narHash": "sha256-65iNidFjwpyxrh/kAY8yjySWYyVX55TDijlL27MXCCc=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "20f18c91e91051c1b85ab13e5664817ec184549e",
+        "rev": "4db4d714e1cdf0f6e1dbe5852b7ce045c9fceb9d",
         "type": "github"
       },
       "original": {
@@ -235,11 +235,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797360895,
-        "narHash": "sha256-Fx1GDl54LvlN2lYwb0LY5GPf9a2YQxnqd6MMQh3F/RY=",
+        "lastModified": 1797517665,
+        "narHash": "sha256-Ko6xrh114d/ToL5Ae4EeqXIDWo+vQuzJ+lv0uuar0+0=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "a7b10362e44f55c7f80f5f4947691eb45ab369c6",
+        "rev": "f0c845dc54cdedb8546646dde13397d09bad9361",
         "type": "github"
       },
       "original": {
@@ -350,11 +350,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797464375,
-        "narHash": "sha256-F0AoK/iGgmpDqYvLzNFgsLjUbwZV8HjkFBEGrN00s3I=",
+        "lastModified": 1797516604,
+        "narHash": "sha256-rm7riSvPkFPu2vM4CkUKlQiw6mZCIh+6LYg0xORazAY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "c5f223534a1f56ecbdc9d3202f7c498d47809246",
+        "rev": "9e15c373013436401a4a7a0e015c6df7415ae074",
         "type": "github"
       },
       "original": {
