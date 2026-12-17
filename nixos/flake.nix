@@ -26,8 +26,8 @@
       url = "git+https://git.voidarc.co.uk/voidarc/omnisearch";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    wshowkeys = {
-      url = "github:DreamMaoMao/wshowkeys";
+    wayshowkey = {
+      url = "github:DreamMaoMao/wayshowkey";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
