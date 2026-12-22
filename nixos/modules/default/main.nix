@@ -11,7 +11,7 @@
   in {
     imports =
       fmod ["portals" "system" "networking"]
-      ++ [inputs.mango.nixosModules.mango];
+      ++ [inputs.mango.nixosModules.mango inputs.chaotic.nixosModules.default];
     documentation = {
       enable = false;
       man.cache.enable = false;
@@ -25,7 +25,7 @@
       tmp.cleanOnBoot = true;
       consoleLogLevel = 3;
       plymouth.enable = false;
-      kernelPackages = pkgs.linuxPackages_zen;
+      kernelPackages = pkgs.linuxPackages_cachyos-bore;
       loader.timeout = 3;
       kernel.sysctl = {
         "vm.swappiness" = df 150;
@@ -71,8 +71,6 @@
         max-jobs = "auto";
         cores = 0;
         require-sigs = true;
-        substituters = ["https://cache.lantian.pub/lantian"];
-        trusted-public-keys = ["lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="];
       };
       optimise.automatic = true;
     };
@@ -80,7 +78,6 @@
       overlays = [
         inputs.nur.overlays.default
         inputs.nix-packages.overlays.default
-        inputs.nix-cachyos-kernel.overlays.default
       ];
       config.allowUnfree = true;
     };
