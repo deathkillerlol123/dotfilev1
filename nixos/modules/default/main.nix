@@ -78,6 +78,22 @@
       overlays = [
         inputs.nur.overlays.default
         inputs.nix-packages.overlays.default
+        (_final: prev: {
+          linuxPackages_cachyos-bore =
+            prev.linuxPackages_cachyos-bore.extend
+            (_kfinal: kprev: {
+              xone = kprev.xone.overrideAttrs (old: {
+                postPatch =
+                  (old.postPatch or "")
+                  + ''
+                    substituteInPlace driver/headset.c \
+                      --replace-fail \
+                      'snd_card_free_on_error(&client->dev, gip_headset_init_pcm(headset))' \
+                      'gip_headset_init_pcm(headset)'
+                  '';
+              });
+            });
+        })
       ];
       config.allowUnfree = true;
     };

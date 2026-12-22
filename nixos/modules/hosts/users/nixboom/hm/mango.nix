@@ -91,7 +91,7 @@
         gap_outer_horizontal = 0
         gap_outer_vertical = 0
 
-        border_px = 1
+        border_px = 0
         border_color = 0x00FFFFFF
         root_color = 0x201b14ff
         focus_color = 0x00FFFFFF

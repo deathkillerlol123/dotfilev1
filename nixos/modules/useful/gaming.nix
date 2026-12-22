@@ -20,14 +20,11 @@
           gamescopeSession.enable = true;
           protontricks.enable = true;
           extest.enable = true;
-          #extraCompatPackages = with pkgs; [proton-ge-bin];
         };
       };
       environment.systemPackages = with pkgs; [protonup-qt heroic];
       hardware = lib.mkIf config.gaming.xbox.enable {
         xone.enable = true;
-        xpad-noone.enable = false;
-        xpadneo.enable = false;
         graphics = {
           enable = true;
           enable32Bit = true;
