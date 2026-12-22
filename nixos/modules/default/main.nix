@@ -71,6 +71,8 @@
         max-jobs = "auto";
         cores = 0;
         require-sigs = true;
+        substituters = ["https://cache.lantian.pub/lantian"];
+        trusted-public-keys = ["lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="];
       };
       optimise.automatic = true;
     };
@@ -78,6 +80,7 @@
       overlays = [
         inputs.nur.overlays.default
         inputs.nix-packages.overlays.default
+        inputs.nix-cachyos-kernel.overlays.default
       ];
       config.allowUnfree = true;
     };

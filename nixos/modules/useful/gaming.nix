@@ -23,7 +23,7 @@
           #extraCompatPackages = with pkgs; [proton-ge-bin];
         };
       };
-      environment.systemPackages = with pkgs; [protonup-qt heroic];
+      environment.systemPackages = with pkgs; [protonup-qt heroic mangohud];
       hardware = lib.mkIf config.gaming.xbox.enable {
         xone.enable = true;
         xpad-noone.enable = false;
