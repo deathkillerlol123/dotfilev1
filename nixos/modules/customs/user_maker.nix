@@ -66,19 +66,7 @@
           ];
         })
         enabledUsers;
-      programs = lib.mkMerge [
-        {
-          nh = {
-            enable = true;
-            clean = {
-              enable = true;
-              extraArgs = "--keep 3";
-            };
-          };
-          nix-ld.enable = true;
-        }
-        (lib.genAttrs shells (_: {enable = true;}))
-      ];
+      programs = lib.mkMerge [(lib.genAttrs shells (_: {enable = true;}))];
     };
   };
 }
