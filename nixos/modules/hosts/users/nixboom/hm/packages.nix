@@ -17,6 +17,7 @@
         grim
         slurp
         swappy
+        nix-init
       ];
     };
     services.flatpak = {
