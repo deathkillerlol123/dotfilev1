@@ -9,7 +9,6 @@
       packages = with pkgs; [
         cwal
         awww
-        fuzzel
         bzmenu
         pwmenu
         cliphist
@@ -20,6 +19,7 @@
         nix-init
       ];
     };
+    programs.fuzzel.enable = true;
     services.flatpak = {
       update.onActivation = true;
       packages = ["org.vinegarhq.Sober"];
