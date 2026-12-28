@@ -78,8 +78,8 @@
         bind = Alt+CTRL,left,resizewin,-50,+0
         bind = Alt+CTRL,right,resizewin,+50,+0
 
-        window_rule = app_id:ghostty,focused_opacity:0.85
-        window_rule = app_id:ghostty,unfocused_opacity:0.85
+        window_rule = app_id:ghostty,focused_opacity:0.75
+        window_rule = app_id:ghostty,unfocused_opacity:0.75
         window_rule = app_id:firefox,is_fake_fullscreen:1
         window_rule = is_global:1,is_overlay:1
 
