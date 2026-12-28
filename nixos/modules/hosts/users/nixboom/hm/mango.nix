@@ -83,6 +83,9 @@
         window_rule = app_id:firefox,is_fake_fullscreen:1
         window_rule = is_global:1,is_overlay:1
 
+        focused_opacity = 1.0
+        unfocused_opacity = 0.65
+
         mousebind = Alt,btn_left,moveresize,curmove
         mousebind = Alt,btn_right,moveresize,curresize
 
@@ -191,8 +194,6 @@
         shadows_color = 0x000000ff
         border_radius = 0
         no_radius_when_single = 0
-        focused_opacity = 1.0
-        unfocused_opacity = 0.65
         animations = 0
         layer_animations = 1
         animation_type_open = slide
