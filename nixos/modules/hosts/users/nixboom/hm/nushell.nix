@@ -24,7 +24,6 @@
             nix flake update
             n
             nix store gc
-            sudo nix store optimise
             nh clean all -k 2
             gu
           }

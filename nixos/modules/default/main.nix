@@ -26,7 +26,7 @@
       consoleLogLevel = 3;
       plymouth.enable = false;
       kernelPackages = pkgs.linuxPackages_cachyos-bore;
-      loader.timeout = 3;
+      loader.timeout = 1;
       kernel.sysctl = {
         "vm.swappiness" = df 150;
         "vm.watermark_boost_factor" = df 0;
