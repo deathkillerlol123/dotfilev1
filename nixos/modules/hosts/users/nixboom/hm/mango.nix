@@ -123,8 +123,6 @@
         default_master_count = 1
         smart_gaps = 0
         hotarea_size = 10
-        enable_hotarea = 0
-        hotarea_corner = 0
         overview_gap_inner = 5
         overview_gap_outer = 15
 

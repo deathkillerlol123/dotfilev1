@@ -3,7 +3,7 @@
     environment.systemPackages = with pkgs;
       [os-prober efibootmgr]
       ++ [lix nh]
-      ++ [zip git jujutsu gh]
+      ++ [git jujutsu gh]
       ++ [ntfs3g borgbackup bottom]
       ++ [zoxide nix-search-tv fzf]
       ++ [nixd alejandra deadnix]

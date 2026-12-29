@@ -2,7 +2,10 @@
   flake.nixosModules.portals = {pkgs, ...}: {
     xdg.portal = {
       enable = true;
-      extraPortals = with pkgs; [xdg-desktop-portal-wlr];
+      extraPortals = with pkgs; [
+        xdg-desktop-portal-wlr
+        xdg-desktop-portal-gtk
+      ];
       config.common.default = ["gtk" "wlr"];
     };
     environment.systemPackages = with pkgs; [wlr-randr xdg-desktop-portal-wlr];
