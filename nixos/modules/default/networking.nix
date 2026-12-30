@@ -20,6 +20,5 @@
         DNSOverTLS = "opportunistic";
       };
     };
-    hardware.enableRedistributableFirmware = true;
   };
 }

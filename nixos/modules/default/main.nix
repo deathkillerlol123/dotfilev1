@@ -61,7 +61,10 @@
       };
     };
     system.autoUpgrade.runGarbageCollection = true;
-    hardware.enableAllFirmware = false;
+    hardware = {
+      enableAllFirmware = false;
+      enableRedistributableFirmware = true;
+    };
     powerManagement.cpuFreqGovernor = "performance";
     time.timeZone = "Europe/London";
     nix = {
