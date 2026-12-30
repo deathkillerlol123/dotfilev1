@@ -14,6 +14,7 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    ncro.url = "github:manic-systems/ncro";
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     mango = {
       url = "github:mangowm/mango";
