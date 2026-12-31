@@ -1,7 +1,7 @@
 {
   flake.nixosModules.system = {pkgs, ...}: {
     environment.systemPackages = with pkgs;
-      [os-prober efibootmgr]
+      [os-prober]
       ++ [lix nh]
       ++ [git jujutsu gh]
       ++ [ntfs3g borgbackup bottom]
