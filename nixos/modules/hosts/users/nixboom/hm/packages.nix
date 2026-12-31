@@ -17,7 +17,6 @@
         slurp
         swappy
         nix-init
-        mcat
       ];
     };
     programs.fuzzel.enable = true;

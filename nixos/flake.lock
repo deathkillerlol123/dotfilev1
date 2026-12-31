@@ -47,11 +47,11 @@
       },
       "locked": {
         "dir": "pkgs/firefox-addons",
-        "lastModified": 1798603366,
-        "narHash": "sha256-qzhyEfn1cKGQIatL2mHv4y3/eiC8HXnZsqJs67DJISg=",
+        "lastModified": 1798689760,
+        "narHash": "sha256-xZc7hKmoD9fKQ2YmLSnQyZhHa4NCy4Gke0cWGHEI990=",
         "ref": "refs/heads/master",
-        "rev": "84b8bceed65384d33c5bc09eedd6858942c3755b",
-        "revCount": 5123,
+        "rev": "80182ba396a4f957a73f8f68d1a44dba3bfa7abd",
+        "revCount": 5124,
         "type": "git",
         "url": "https://gitlab.com/rycee/nur-expressions.git"
       },
@@ -259,11 +259,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1798631498,
-        "narHash": "sha256-oYfo6MyC6O5wFHgRoc42TnuCENwN61tmx/EYhAMQ5vA=",
+        "lastModified": 1798718009,
+        "narHash": "sha256-oebiF4geQp6xbz880Os65LMm2Db/yteqDvN5SuFLJng=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "c5d2fc36b2ba1a032e5a27530ecae25878ce5f82",
+        "rev": "5f64a2f376db1e3c967a6281d8763945d07e765b",
         "type": "github"
       },
       "original": {
@@ -314,11 +314,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798676057,
-        "narHash": "sha256-caVtIWaxte21QdHQL7tB9YPpOLFSGo3W7LPLgJ0euG0=",
+        "lastModified": 1798676812,
+        "narHash": "sha256-bqpGDqwNr5jzxgFJY4+2ZpxUGEOEQurK5Q32rjfHXhI=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "451ae6ef3a036b5e98e5252ed240286b89e44a69",
+        "rev": "0697b3263bf6cea725dfad2b32a54571790cdd45",
         "type": "github"
       },
       "original": {
@@ -455,11 +455,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798675982,
-        "narHash": "sha256-pSqTs/jvyuorj6EkLsCK6gt1rMWW44H3f1u5XcqJd6E=",
+        "lastModified": 1798721820,
+        "narHash": "sha256-/ap5cQHaMWl8xKiRH3JQlw4B1kGcG9T78ayuYVIa5jY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "6af44e6f70cfd5c6ddb611270189cc67cad8c15e",
+        "rev": "14e60542b4b2b2cc420e040971932da6847c1d2d",
         "type": "github"
       },
       "original": {
@@ -564,11 +564,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1798603320,
-        "narHash": "sha256-71bcInF+NSMiYNkYzPLQd66cz1x9EptTAPALkskjSLA=",
+        "lastModified": 1798693279,
+        "narHash": "sha256-iQcUYsNuF3mT8VbXNl1j4ZkbWvcxYzHEzHy0FPS07rU=",
         "owner": "nix-community",
         "repo": "nix-wrapper-modules",
-        "rev": "52f7306ec864dfeb02dca39821d32782b1b37e52",
+        "rev": "8bc916c2bda85649f10ea5eb27b718bd44b6f736",
         "type": "github"
       },
       "original": {
