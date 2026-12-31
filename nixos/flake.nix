@@ -4,7 +4,8 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
-    chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
+    #chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
+    chaotic.url = "github:chaotic-cx/nyx/924241fd496d1ba3b69a2222d9072b83d194786d";
     nur = {
       url = "github:nix-community/NUR";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -36,6 +37,8 @@
         inputs.home-manager.flakeModules.home-manager
         (inputs.import-tree ./modules)
       ];
-      flake = {};
+      flake = {
+        modules = [inputs.mango.nixosModules.mango];
+      };
     };
 }

@@ -10,8 +10,7 @@
     fmod = names: map (x: self.nixosModules.${x}) names;
   in {
     imports =
-      fmod ["portals" "system" "networking" "binarycache"]
-      ++ [inputs.mango.nixosModules.mango inputs.chaotic.nixosModules.default];
+      fmod ["portals" "system" "networking" "binarycache"] ++ [inputs.chaotic.nixosModules.default];
     documentation = {
       enable = false;
       man.cache.enable = false;

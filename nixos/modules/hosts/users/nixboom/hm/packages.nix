@@ -16,7 +16,7 @@
         grim
         slurp
         swappy
-        nix-init
+        #nix-init
       ];
     };
     programs.fuzzel.enable = true;
