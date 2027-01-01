@@ -10,16 +10,12 @@
     fmod = names: map (x: self.nixosModules.${x}) names;
   in {
     imports =
-      fmod ["portals" "system" "networking" "binarycache"] ++ [inputs.chaotic.nixosModules.default];
+      fmod ["portals" "system" "networking" "binarycache" "virtualisation"] ++ [inputs.chaotic.nixosModules.default];
     documentation = {
       enable = false;
       man.cache.enable = false;
     };
-    virtualisation.libvirtd = {
-      enable = false;
-      onBoot = "ignore";
-      onShutdown = "shutdown";
-    };
+    virtual.enable = true;
     boot = {
       tmp.cleanOnBoot = true;
       consoleLogLevel = 3;
