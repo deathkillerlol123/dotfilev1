@@ -10,18 +10,23 @@
     fmod = names: map (x: self.nixosModules.${x}) names;
   in {
     imports =
-      fmod ["portals" "system" "networking" "binarycache" "virtualisation"] ++ [inputs.chaotic.nixosModules.default];
-    documentation = {
-      enable = false;
-      man.cache.enable = false;
+      fmod ["portals" "system" "networking" "binarycache" "virtualisation"]
+      ++ [inputs.chaotic.nixosModules.default];
+    documentation.enable = false;
+    virtual.enable = false;
+    time.timeZone = "Europe/London";
+    powerManagement.cpuFreqGovernor = "performance";
+    programs = enabled ["dconf" "xwayland"];
+    security = {
+      pam.services.swaylock = {};
+      polkit.enable = true;
     };
-    virtual.enable = true;
     boot = {
-      tmp.cleanOnBoot = true;
+      loader.timeout = 1;
       consoleLogLevel = 3;
+      tmp.cleanOnBoot = true;
       plymouth.enable = false;
       kernelPackages = pkgs.linuxPackages_cachyos-bore;
-      loader.timeout = 1;
       kernel.sysctl = {
         "vm.swappiness" = df 150;
         "vm.watermark_boost_factor" = df 0;
@@ -31,11 +36,10 @@
     };
     zramSwap = {
       enable = true;
-      algorithm = "zstd";
       priority = df 100;
+      algorithm = "zstd";
       memoryPercent = df 50;
     };
-    programs = enabled ["dconf" "xwayland"];
     services =
       enabled ["flatpak" "libinput" "fstrim"]
       // {
@@ -51,28 +55,28 @@
       };
     systemd = {
       services = {
-        NetworkManager-wait-online.enable = false;
         nix-daemon.enable = df true;
+        NetworkManager-wait-online.enable = false;
       };
     };
-    system.autoUpgrade.runGarbageCollection = true;
     hardware = {
       enableAllFirmware = false;
       enableRedistributableFirmware = true;
     };
-    powerManagement.cpuFreqGovernor = "performance";
-    time.timeZone = "Europe/London";
+
+    system.autoUpgrade.runGarbageCollection = true;
     nix = {
-      settings = {
-        experimental-features = ["nix-command" "flakes"];
-        auto-optimise-store = true;
-        max-jobs = "auto";
-        cores = 0;
-        require-sigs = true;
-      };
       optimise.automatic = true;
+      settings = {
+        cores = 0;
+        max-jobs = "auto";
+        require-sigs = true;
+        auto-optimise-store = true;
+        experimental-features = ["nix-command" "flakes"];
+      };
     };
     nixpkgs = {
+      config.allowUnfree = true;
       overlays = [
         inputs.nur.overlays.default
         inputs.nix-packages.overlays.default
@@ -93,11 +97,6 @@
             });
         })
       ];
-      config.allowUnfree = true;
-    };
-    security = {
-      pam.services.swaylock = {};
-      polkit.enable = true;
     };
   };
 }
